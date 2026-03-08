@@ -1,0 +1,14 @@
+{
+  "name": "Bun",
+  "dockerFile": "Dockerfile",
+  "postCreateCommand": "bun install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "editorconfig.editorconfig",
+        "oven.bun-vscode",
+        "biomejs.biome"
+      ]
+    }
+  }
+}

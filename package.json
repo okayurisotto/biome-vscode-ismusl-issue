@@ -1,0 +1,19 @@
+{
+  "name": "biome-vscode-issue",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "module": "index.ts",
+  "devDependencies": {
+    "@biomejs/biome": "2.4.6",
+    "@tsconfig/bun": "1.0.10",
+    "@tsconfig/strictest": "2.0.8",
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "is-wsl": "3.1.1"
+  }
+}
